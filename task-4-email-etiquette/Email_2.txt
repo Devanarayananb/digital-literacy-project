@@ -1,0 +1,21 @@
+Subject: Summer Internship Inquiry - Alan Joseph
+
+Dear Mr.Alex Crompton,
+
+As a second year Cybersecurity at Carnegie Mellon University (CMU) , I am writing to express my interest in summer internship with CrowdStrike. Your recent focus on zero-trust architecture aligns perfect with my technical background.
+
+My recent project includes:
+
+1. Vulnerability Assessment & Penetration Testing: Conducted a security audit of Web Application Stack using Nmap, Metasploit and Burp Suite. Identifying and documenting three critical vulnerability.
+
+2. Security Scripting: Developed a custom python script to automate log analysis  reducing the time required to identify suspicious log in patterns.
+
+I have attached my resume and links to my GitHub and TryHackMe profile for your review. I am eager to apply hands on experience in treat detection and risk mitigation to support your security team.
+
+Thank you for your time and consideration.
+
+Best regards,
+
+Alan Joseph
++91 2389974576
+LinkedIn- AlanJoseph404
